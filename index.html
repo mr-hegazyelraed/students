@@ -296,6 +296,7 @@ body{min-height:100vh;min-height:100dvh;padding-top:env(safe-area-inset-top,0px)
             <div class="absolute top-4 left-4 flex gap-2" dir="ltr">
                 <button type="button" onclick="toggleLang()" title="Language / اللغة" class="px-2.5 py-1.5 bg-[#F1F5F9] text-[#64748B] rounded-lg text-[11px] font-bold border border-[#E2E8F0]"><i class="fa-solid fa-language"></i> <span class="lang-label">EN</span></button>
                 <button type="button" onclick="toggleTheme()" title="Dark / Light" class="px-2.5 py-1.5 bg-[#F1F5F9] text-[#64748B] rounded-lg text-[11px] font-bold border border-[#E2E8F0]"><i class="fa-solid fa-moon theme-ico"></i></button>
+                <button type="button" onclick="installApp()" title="تثبيت الموقع كتطبيق" class="install-btn px-2.5 py-1.5 bg-[#f5a623] text-[#081a36] rounded-lg text-[11px] font-bold border border-[#e69512]"><i class="fa-solid fa-download"></i> <span>تثبيت التطبيق</span></button>
             </div>
             <div class="text-center space-y-3 mb-6">
                 <div class="mx-auto w-44 h-44 max-w-full rounded-full overflow-hidden shadow-lg shadow-black/30 ring-2 ring-[#f5a623]/60">
@@ -321,7 +322,7 @@ body{min-height:100vh;min-height:100dvh;padding-top:env(safe-area-inset-top,0px)
             </form>
         </div>
         <div class="dev-marquee absolute bottom-0 inset-x-0 bg-[#0F172A] text-blue-100 text-xs sm:text-sm py-2.5 border-t border-white/10 no-print" aria-label="حقوق التصميم والتواصل مع المطوّر">
-            <div class="dev-marquee-track"><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">بشمهندس إبراهيم عبد الراضي</b> <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">بشمهندس  إبراهيم عبد الراضي</b> — <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">بشمهندس  إبراهيم عبد الراضي</b> —<a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">بشمهندس إبراهيم عبد الراضي</b> — <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span></div>
+            <div class="dev-marquee-track"><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">م. إبراهيم عبد الراضي</b> — لتصميم المواقع وصيانتها تواصل معي: <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">م. إبراهيم عبد الراضي</b> — لتصميم المواقع وصيانتها تواصل معي: <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">م. إبراهيم عبد الراضي</b> — لتصميم المواقع وصيانتها تواصل معي: <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">م. إبراهيم عبد الراضي</b> — لتصميم المواقع وصيانتها تواصل معي: <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span></div>
         </div>
     </div>
 
@@ -344,6 +345,7 @@ body{min-height:100vh;min-height:100dvh;padding-top:env(safe-area-inset-top,0px)
                         <i class="fa-solid fa-file-excel"></i> <span class="hidden sm:inline">تصدير كل البيانات</span>
                     </button>
                     <span id="headerAdminName" dir="auto" style="unicode-bidi:plaintext" class="hidden md:inline text-xs font-bold bg-white/10 px-3 py-1.5 rounded-full border border-white/10 text-white max-w-[180px] truncate">مدير النظام</span>
+                    <button type="button" onclick="installApp()" title="تثبيت الموقع كتطبيق على جهازك" class="install-btn px-2.5 py-1.5 bg-[#f5a623] hover:bg-amber-400 text-[#081a36] text-xs font-bold rounded-xl flex items-center gap-1.5 transition"><i class="fa-solid fa-download"></i> <span class="hidden sm:inline">تثبيت التطبيق</span></button>
                     <button onclick="toggleLang()" title="Language / اللغة" class="px-2 py-1.5 bg-white/10 hover:bg-white/20 text-white text-[11px] font-bold rounded-xl border border-white/10"><i class="fa-solid fa-language"></i> <span class="lang-label">EN</span></button>
                     <button onclick="toggleTheme()" title="Dark / Light" class="p-2 text-blue-200 hover:text-white hover:bg-white/5 rounded-xl"><i class="fa-solid fa-moon text-base theme-ico"></i></button>
                     <button onclick="openChangePasswordModal()" title="تغيير كلمة المرور" class="p-2 text-blue-200 hover:text-white hover:bg-white/5 rounded-xl"><i class="fa-solid fa-key text-base"></i></button>
@@ -719,7 +721,7 @@ body{min-height:100vh;min-height:100dvh;padding-top:env(safe-area-inset-top,0px)
         </main>
 
         <div class="dev-marquee w-full bg-[#0F172A] text-blue-100 text-xs sm:text-sm py-2.5 border-t border-white/10 no-print" aria-label="حقوق التصميم والتواصل مع المطوّر">
-            <div class="dev-marquee-track"><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">بشمهندس  إبراهيم عبد الراضي</b> — <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">بشمهندس إبراهيم عبد الراضي</b> — <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">بشمهندس  إبراهيم عبد الراضي</b> —<a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">بشمهندس  إبراهيم عبد الراضي</b> — ي: <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span></div>
+            <div class="dev-marquee-track"><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">م. إبراهيم عبد الراضي</b> — لتصميم المواقع وصيانتها تواصل معي: <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">م. إبراهيم عبد الراضي</b> — لتصميم المواقع وصيانتها تواصل معي: <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">م. إبراهيم عبد الراضي</b> — لتصميم المواقع وصيانتها تواصل معي: <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span><span class="dev-marquee-item"><i class="fa-solid fa-code text-blue-300"></i> هذا الموقع من تصميم وبرمجة <b class="text-white">م. إبراهيم عبد الراضي</b> — لتصميم المواقع وصيانتها تواصل معي: <a href="tel:+201155121562" dir="ltr" class="font-bold text-amber-300 hover:text-amber-200 underline">01155121562</a> <i class="fa-solid fa-star text-amber-300"></i></span></div>
         </div>
 
     </div>
@@ -1217,7 +1219,8 @@ body{min-height:100vh;min-height:100dvh;padding-top:env(safe-area-inset-top,0px)
         const DEFAULT_STUDENTS = [];
 const LOG_DAYS = 90; // عدد أيام سجل الحضور اللي بيتحمل عند فتح الموقع
 const SUPABASE_URL = "https://qtpoowqvhdqmiwnncnjj.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF0cG9vd3F2aGRxbWl3bm5jbmpqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU0Mzc5NDQsImV4cCI6MjExMTAxMzk0NH0.-W2fk0_YA262QbWBRXxAJQBrW65X3cUDjbEpfRazQTk"
+const SUPABASE_PUBLISHABLE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF0cG9vd3F2aGRxbWl3bm5jbmpqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU0Mzc5NDQsImV4cCI6MjExMTAxMzk0NH0.-W2fk0_YA262QbWBRXxAJQBrW65X3cUDjbEpfRazQTk";
+
 const supabaseClient = window.supabase.createClient(
     SUPABASE_URL,
     SUPABASE_PUBLISHABLE_KEY
@@ -4758,12 +4761,16 @@ ${row('إجمالي المطلوب', n(total) + ' جنيه')}${row('إجمالي
     if (window.UI_LANG === 'en') applyI18N(); else { i18nObserver.observe(document.body, OBS_OPTS); applyI18N(); }
 </script>
 <script>
-// ===== تثبيت الموقع كتطبيق =====
+// ===== تثبيت الموقع كتطبيق: زرار دايم (الهيدر + شاشة الدخول) + شريط تنبيه لمرة =====
 (function(){
   const standalone=()=>window.matchMedia('(display-mode:standalone)').matches||navigator.standalone===true;
-  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  const ua=navigator.userAgent;
+  const ios=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  const android=/android/i.test(ua);
+  const inApp=/FBAN|FBAV|Instagram|Line\/|WhatsApp|Snapchat|TikTok/i.test(ua);
   let dip=null;
   const seen=()=>{try{return localStorage.getItem('install_dismissed')==='1'}catch(e){return false}};
+  function refresh(){document.querySelectorAll('.install-btn').forEach(b=>{b.style.display=standalone()?'none':''})}
   function bar(html,btn){
     if(standalone()||seen()||document.getElementById('installBar'))return;
     const d=document.createElement('div');d.id='installBar';d.style.display='flex';
@@ -4771,11 +4778,41 @@ ${row('إجمالي المطلوب', n(total) + ' جنيه')}${row('إجمالي
     document.body.appendChild(d);
     d.querySelector('#installX').onclick=()=>{try{localStorage.setItem('install_dismissed','1')}catch(e){};d.remove()};
     const go=d.querySelector('#installGo');
-    if(go)go.onclick=async()=>{if(!dip)return;dip.prompt();try{await dip.userChoice}catch(e){};dip=null;d.remove()};
+    if(go)go.onclick=()=>window.installApp();
   }
-  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();dip=e;bar('ثبّت الموقع كتطبيق على موبايلك',true)});
-  window.addEventListener('appinstalled',()=>{const b=document.getElementById('installBar');if(b)b.remove()});
+  function help(){
+    if(document.getElementById('installHelp'))return;
+    let title='تثبيت التطبيق',steps;
+    if(inApp)steps=['افتح الموقع في متصفح <b>Chrome</b> (الرابط مفتوح داخل تطبيق تاني ومش بيدعم التثبيت).','من قائمة التطبيق اختار «فتح في المتصفح».'];
+    else if(ios)steps=['افتح الموقع في <b>Safari</b> (التثبيت مش بيشتغل من Chrome على الآيفون).','اضغط زر المشاركة <b>⬆︎</b> أسفل الشاشة.','اختار <b>«إضافة إلى الشاشة الرئيسية»</b> ثم «إضافة».'];
+    else if(android)steps=['اضغط على قائمة المتصفح <b>⋮</b> أعلى الشاشة.','اختار <b>«تثبيت التطبيق»</b> أو «إضافة إلى الشاشة الرئيسية».','لو الخيار مش ظاهر: حدّث الصفحة وانتظر ثواني، وتأكد إنك بتفتح الموقع في Chrome.'];
+    else steps=['في Chrome أو Edge: اضغط أيقونة التثبيت <b>⊕</b> في آخر شريط العنوان.','أو من القائمة <b>⋮</b> اختار «تثبيت Mr Hegazy El-Raed».','لو مفيش أيقونة: حدّث الصفحة وانتظر ثواني.'];
+    const o=document.createElement('div');o.id='installHelp';
+    o.style.cssText='position:fixed;inset:0;z-index:500;background:rgba(2,6,23,.6);display:flex;align-items:center;justify-content:center;padding:16px';
+    o.innerHTML='<div dir="rtl" style="background:#fff;color:#0f172a;max-width:380px;width:100%;border-radius:18px;padding:20px;box-shadow:0 20px 50px rgba(0,0,0,.35);font-family:inherit">'
+      +'<div style="font-weight:800;font-size:16px;margin-bottom:10px">📲 '+title+'</div>'
+      +'<ol style="margin:0;padding-right:20px;line-height:1.9;font-size:14px">'+steps.map(s=>'<li>'+s+'</li>').join('')+'</ol>'
+      +'<button id="installHelpX" style="margin-top:14px;width:100%;padding:10px;border-radius:12px;background:#172554;color:#fff;font-weight:700;border:0">تمام</button></div>';
+    o.onclick=e=>{if(e.target===o)o.remove()};
+    document.body.appendChild(o);
+    o.querySelector('#installHelpX').onclick=()=>o.remove();
+  }
+  window.installApp=async function(){
+    if(standalone())return;
+    const b=document.getElementById('installBar');
+    if(dip){
+      const ev=dip;dip=null;
+      try{ev.prompt();await ev.userChoice}catch(e){}
+      if(b)b.remove();
+      return;
+    }
+    help();
+  };
+  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();dip=e;bar('ثبّت الموقع كتطبيق على موبايلك',true);refresh()});
+  window.addEventListener('appinstalled',()=>{dip=null;const b=document.getElementById('installBar');if(b)b.remove();refresh()});
   if(ios)window.addEventListener('load',()=>setTimeout(()=>bar('للتثبيت: اضغط زر المشاركة <b>⬆︎</b> ثم «إضافة إلى الشاشة الرئيسية»',false),2500));
+  try{window.matchMedia('(display-mode:standalone)').addEventListener('change',refresh)}catch(e){}
+  refresh();
 })();
 </script>
 <script>if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>

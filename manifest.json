@@ -4,7 +4,7 @@
   "description": "نظام الحضور والامتحانات - Hegazy El-Raed",
   "lang": "ar",
   "dir": "rtl",
-  "id": "./",
+  "id": "hegazy-attendance",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
